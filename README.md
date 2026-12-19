@@ -34,6 +34,14 @@ The illustrations are concept art. We haven’t announced release dates or publi
 
 [Browse the full archive](https://brutaldroid.com/?page=YouTube+Videos) or [follow BrutalDroid on YouTube](https://www.youtube.com/@Brutaldroid).
 
+## Game privacy policies
+
+These policies cover the current previews and studio communications while the games are in development.
+
+- [Bicycle Chop](https://brutaldroid.com/privacy/bicycle-chop.html) · For families and older players
+- [Banana Helicopter](https://brutaldroid.com/privacy/banana-helicopter.html) · For families and older players
+- [Football Horror](https://brutaldroid.com/privacy/football-horror.html) · For older audiences, not directed to children
+
 ## Feedback and support
 
 For project feedback, email [brutaldroid@gmail.com](mailto:brutaldroid@gmail.com) with the project name and what you’d like to see. For technical help or privacy requests, visit [developer support](https://brutaldroid.com/?page=Support). Please keep personal information out of public issues.
