@@ -42,6 +42,14 @@ These policies cover the current previews and studio communications while the ga
 - [Banana Helicopter](https://brutaldroid.com/privacy/banana-helicopter.html) · For families and older players
 - [Football Horror](https://brutaldroid.com/privacy/football-horror.html) · For older audiences, not directed to children
 
+## Game Terms of Service
+
+Each game is in development. These terms cover the public previews and explain what to expect before release.
+
+- [Bicycle Chop Terms of Service](https://brutaldroid.com/terms/bicycle-chop.html)
+- [Banana Helicopter Terms of Service](https://brutaldroid.com/terms/banana-helicopter.html)
+- [Football Horror Terms of Service](https://brutaldroid.com/terms/football-horror.html)
+
 ## Feedback and support
 
 For project feedback, email [brutaldroid@gmail.com](mailto:brutaldroid@gmail.com) with the project name and what you’d like to see. For technical help or privacy requests, visit [developer support](https://brutaldroid.com/?page=Support). Please keep personal information out of public issues.
