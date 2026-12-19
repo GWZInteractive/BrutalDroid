@@ -10,7 +10,7 @@
 
 BrutalDroid started in 2013 with Android tutorials and gameplay videos. Our earliest uploads showed how to turn a Galaxy S4 into a Wi-Fi hotspot and what it was like to play Need for Speed Most Wanted on the Xperia Play.
 
-Thirteen years later, we’re making games of our own. Explore our projects below or [watch the videos that started it all](https://brutaldroid.com/?page=YouTube+Videos).
+Thirteen years later, we’re making games of our own. [Follow our story in three videos](https://brutaldroid.com/?page=About+Us), from a Galaxy S4 tutorial to PC racing and our 2026 return.
 
 ## Games in development
 
