@@ -6,7 +6,11 @@
 
 [![Concept art for Bicycle Chop, Banana Helicopter and Football Horror](https://brutaldroid.com/assets/studio-previews.png)](https://brutaldroid.com/?page=Games)
 
-BrutalDroid started with Android tutorials and gameplay videos on devices like the Xperia Play. Today we’re building games of our own. This repository is our public guide to the projects, early artwork and channel archive.
+## 13 years of BrutalDroid · 2013–2026
+
+BrutalDroid started in 2013 with Android tutorials and gameplay videos. Our earliest uploads showed how to turn a Galaxy S4 into a Wi-Fi hotspot and what it was like to play Need for Speed Most Wanted on the Xperia Play.
+
+Thirteen years later, we’re making games of our own. Explore our projects below or [watch the videos that started it all](https://brutaldroid.com/?page=YouTube+Videos).
 
 ## Games in development
 
