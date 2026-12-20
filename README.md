@@ -67,3 +67,8 @@ Choose a regional edition for game previews, Android projects and support. The [
 [Explore our top 10 Android games](https://brutaldroid.com/?page=Android+Guide) for puzzles, memory challenges and quizzes, plus two tools for automation and file management. Each pick links to its Google Play listing.
 
 [Search BrutalDroid](https://brutaldroid.com/) for a game or app even if you’re unsure of the spelling. SignBridge AI is in development and has no official download yet.
+
+
+[![Illustrated Android guide with a metro map](https://brutaldroid.com/assets/discover/metro.svg)](https://brutaldroid.com/?page=Android+Guide)
+
+Choose an illustrated card to open its Google Play listing. The artwork is original to this guide. For the official site and Bicycle Chop preview, see [name and spelling help](https://brutaldroid.com/?page=Support).
