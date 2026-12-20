@@ -53,3 +53,10 @@ Each game is in development. These terms cover the public previews and explain w
 ## Feedback and support
 
 For project feedback, email [brutaldroid@gmail.com](mailto:brutaldroid@gmail.com) with the project name and what you’d like to see. For technical help or privacy requests, visit [developer support](https://brutaldroid.com/?page=Support). Please keep personal information out of public issues.
+
+
+## Website languages
+
+Choose a regional edition for game previews, Android projects and support. The [homepage](https://brutaldroid.com/) uses your browser language unless you choose a language from the header. Legal documents and original video titles are in English.
+
+[English](https://brutaldroid.com/?lang=en) · [Español · España](https://brutaldroid.com/?lang=es-ES) · [Español · México](https://brutaldroid.com/?lang=es-MX) · [Português · Portugal](https://brutaldroid.com/?lang=pt-PT) · [Português · Brasil](https://brutaldroid.com/?lang=pt-BR) · [Türkçe](https://brutaldroid.com/?lang=tr-TR) · [Русский](https://brutaldroid.com/?lang=ru-RU) · [Українська](https://brutaldroid.com/?lang=uk-UA) · [Deutsch](https://brutaldroid.com/?lang=de-DE) · [Français](https://brutaldroid.com/?lang=fr-FR) · [日本語](https://brutaldroid.com/?lang=ja-JP) · [Bahasa Indonesia](https://brutaldroid.com/?lang=id-ID) · [Filipino](https://brutaldroid.com/?lang=fil-PH) · [हिन्दी](https://brutaldroid.com/?lang=hi-IN) · [اردو](https://brutaldroid.com/?lang=ur-PK) · [العربية · مصر](https://brutaldroid.com/?lang=ar-EG) · [English · Nigeria](https://brutaldroid.com/?lang=en-NG)
