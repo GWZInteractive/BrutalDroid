@@ -60,3 +60,10 @@ For project feedback, email [brutaldroid@gmail.com](mailto:brutaldroid@gmail.com
 Choose a regional edition for game previews, Android projects and support. The [homepage](https://brutaldroid.com/) uses your browser language unless you choose a language from the header. Legal documents and original video titles are in English.
 
 [English](https://brutaldroid.com/?lang=en) · [Español · España](https://brutaldroid.com/?lang=es-ES) · [Español · México](https://brutaldroid.com/?lang=es-MX) · [Português · Portugal](https://brutaldroid.com/?lang=pt-PT) · [Português · Brasil](https://brutaldroid.com/?lang=pt-BR) · [Türkçe](https://brutaldroid.com/?lang=tr-TR) · [Русский](https://brutaldroid.com/?lang=ru-RU) · [Українська](https://brutaldroid.com/?lang=uk-UA) · [Deutsch](https://brutaldroid.com/?lang=de-DE) · [Français](https://brutaldroid.com/?lang=fr-FR) · [日本語](https://brutaldroid.com/?lang=ja-JP) · [Bahasa Indonesia](https://brutaldroid.com/?lang=id-ID) · [Filipino](https://brutaldroid.com/?lang=fil-PH) · [हिन्दी](https://brutaldroid.com/?lang=hi-IN) · [اردو](https://brutaldroid.com/?lang=ur-PK) · [العربية · مصر](https://brutaldroid.com/?lang=ar-EG) · [English · Nigeria](https://brutaldroid.com/?lang=en-NG)
+
+
+## Android guide and site search
+
+[Explore our top 10 Android games](https://brutaldroid.com/?page=Android+Guide) for puzzles, memory challenges and quizzes, plus two tools for automation and file management. Each pick links to its Google Play listing.
+
+[Search BrutalDroid](https://brutaldroid.com/) for a game or app even if you’re unsure of the spelling. SignBridge AI is in development and has no official download yet.
