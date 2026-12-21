@@ -72,3 +72,6 @@ Choose a regional edition for game previews, Android projects and support. The [
 [![Illustrated Android guide with a metro map](https://brutaldroid.com/assets/discover/metro.svg)](https://brutaldroid.com/?page=Android+Guide)
 
 Choose an illustrated card to open its Google Play listing. The artwork is original to this guide. For the official site and Bicycle Chop preview, see [name and spelling help](https://brutaldroid.com/?page=Support).
+
+
+Hover over an illustration with a mouse to zoom to 150%. The animation respects reduced motion preferences.
